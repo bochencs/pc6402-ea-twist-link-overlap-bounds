@@ -1,0 +1,285 @@
+{
+  "3x3": {
+    "beta": 0.65,
+    "controlled": [
+      {
+        "H/S": 2.0004885,
+        "S/W": 2.99914672,
+        "beta": 0.04,
+        "draws": 4096
+      },
+      {
+        "H/S": 1.9999794,
+        "S/W": 2.99983903,
+        "beta": 0.01,
+        "draws": 4096
+      }
+    ],
+    "diagnostics": {
+      "D_number-S": {
+        "estimate": -0.00539844,
+        "paired_se": 0.02593053
+      },
+      "H-(L-1)S": {
+        "estimate": 2.3094775,
+        "paired_se": 0.0195027
+      },
+      "S+H-S^2/W": {
+        "estimate": 0.95404093,
+        "paired_se": 0.10168567
+      },
+      "S-LW": {
+        "estimate": 0.36615349,
+        "paired_se": 0.02199742
+      },
+      "S-S_parallel": {
+        "estimate": 0.25960417,
+        "paired_se": 0.0027277
+      },
+      "S_parallel-LW": {
+        "estimate": 0.10654932,
+        "paired_se": 0.02236211
+      },
+      "cap-H": {
+        "estimate": 9.8918265,
+        "paired_se": 0.02245421
+      },
+      "mixed-weighted": {
+        "estimate": 0.12797477,
+        "paired_se": 0.00150348
+      },
+      "number_squared-S-H": {
+        "estimate": -0.00160046,
+        "paired_se": 0.1100437
+      },
+      "site_bound-mixed": {
+        "estimate": 0.28235504,
+        "paired_se": 0.00124451
+      },
+      "site_bound-weighted": {
+        "estimate": 0.41032981,
+        "paired_se": 0.00076092
+      },
+      "surface-W": {
+        "estimate": 11.47828465,
+        "paired_se": 0.00822763
+      },
+      "upper-H": {
+        "estimate": 19.13427179,
+        "paired_se": 0.03002295
+      },
+      "upper-cap": {
+        "estimate": 9.2424453,
+        "paired_se": 0.04611371
+      }
+    },
+    "draws": 16384,
+    "eq3_rhs": 0.67290356,
+    "fixture": {
+      "leading": 1.4714881,
+      "scaled_cost_at_0.002": 1.47148512
+    },
+    "means": {
+      "D_number": 1.92590111,
+      "H": 6.17207659,
+      "S": 1.93129954,
+      "S_parallel": 1.67169538,
+      "U": 0.08469923,
+      "V": 0.09243315,
+      "W": 0.52171535,
+      "covariance_cap": 16.06390309,
+      "mixed": 0.39054852,
+      "number_squared": 8.10177568,
+      "weighted": 0.26257375
+    },
+    "seed": 6405,
+    "windows": [
+      {
+        "K": 0.25,
+        "a": 0.0,
+        "clipped_ibp": {
+          "estimate": -0.01064275,
+          "paired_se": 0.00940916
+        },
+        "eq2_gap": {
+          "estimate": 0.06257359,
+          "paired_se": 0.00016048
+        },
+        "lhs": 0.00991211,
+        "local_gap": {
+          "estimate": 0.23415909,
+          "paired_se": 0.00700325
+        },
+        "rhs": 0.07248569,
+        "u": 0.05
+      },
+      {
+        "K": 0.5,
+        "a": 0.35,
+        "clipped_ibp": {
+          "estimate": 0.01139758,
+          "paired_se": 0.01430025
+        },
+        "eq2_gap": {
+          "estimate": 0.12737801,
+          "paired_se": 0.00018928
+        },
+        "lhs": 0.01759338,
+        "local_gap": {
+          "estimate": 0.6031747,
+          "paired_se": 0.00869471
+        },
+        "rhs": 0.14497139,
+        "u": 0.05
+      }
+    ]
+  },
+  "4x3": {
+    "beta": 0.85,
+    "controlled": [
+      {
+        "H/S": 2.99919942,
+        "S/W": 3.99964715,
+        "beta": 0.04,
+        "draws": 4096
+      },
+      {
+        "H/S": 2.99985527,
+        "S/W": 3.99969081,
+        "beta": 0.01,
+        "draws": 4096
+      }
+    ],
+    "diagnostics": {
+      "D_number-S": {
+        "estimate": 0.00224758,
+        "paired_se": 0.0367425
+      },
+      "H-(L-1)S": {
+        "estimate": 5.52979781,
+        "paired_se": 0.0509536
+      },
+      "S+H-S^2/W": {
+        "estimate": 2.06883553,
+        "paired_se": 0.24936827
+      },
+      "S-LW": {
+        "estimate": 0.58714069,
+        "paired_se": 0.02800235
+      },
+      "S-S_parallel": {
+        "estimate": 0.42523935,
+        "paired_se": 0.00637927
+      },
+      "S_parallel-LW": {
+        "estimate": 0.16190134,
+        "paired_se": 0.02815081
+      },
+      "cap-H": {
+        "estimate": 24.0382865,
+        "paired_se": 0.09202923
+      },
+      "mixed-weighted": {
+        "estimate": 0.29640755,
+        "paired_se": 0.0039403
+      },
+      "number_squared-S-H": {
+        "estimate": -0.15812994,
+        "paired_se": 0.24667957
+      },
+      "site_bound-mixed": {
+        "estimate": 0.63464903,
+        "paired_se": 0.00353583
+      },
+      "site_bound-weighted": {
+        "estimate": 0.93105657,
+        "paired_se": 0.00265045
+      },
+      "surface-W": {
+        "estimate": 11.69009859,
+        "paired_se": 0.00784101
+      },
+      "upper-H": {
+        "estimate": 49.01984567,
+        "paired_se": 0.10383626
+      },
+      "upper-cap": {
+        "estimate": 24.98155917,
+        "paired_se": 0.1559461
+      }
+    },
+    "draws": 8192,
+    "eq3_rhs": 1.34888658,
+    "fixture": {
+      "leading": 0.97005629,
+      "scaled_cost_at_0.002": 0.97008979
+    },
+    "means": {
+      "D_number": 1.82899392,
+      "H": 11.01003684,
+      "S": 1.82674634,
+      "S_parallel": 1.401507,
+      "U": 0.08390262,
+      "V": 0.07212356,
+      "W": 0.30990141,
+      "covariance_cap": 35.04832334,
+      "mixed": 0.71423756,
+      "number_squared": 12.67865324,
+      "weighted": 0.41783001
+    },
+    "seed": 6406,
+    "windows": [
+      {
+        "K": 0.25,
+        "a": 0.0,
+        "clipped_ibp": {
+          "estimate": 0.0007353,
+          "paired_se": 0.01520245
+        },
+        "eq2_gap": {
+          "estimate": 0.07358252,
+          "paired_se": 0.00020486
+        },
+        "lhs": 0.00834351,
+        "local_gap": {
+          "estimate": 0.323246,
+          "paired_se": 0.01076944
+        },
+        "rhs": 0.08192603,
+        "u": 0.05
+      },
+      {
+        "K": 0.5,
+        "a": 0.35,
+        "clipped_ibp": {
+          "estimate": -0.01866423,
+          "paired_se": 0.0229038
+        },
+        "eq2_gap": {
+          "estimate": 0.15020459,
+          "paired_se": 0.00023134
+        },
+        "lhs": 0.01364746,
+        "local_gap": {
+          "estimate": 0.93054935,
+          "paired_se": 0.01288216
+        },
+        "rhs": 0.16385205,
+        "u": 0.05
+      }
+    ]
+  },
+  "rational_3x3": {
+    "decimal": 0.116857217149625,
+    "trace_product": "91914087041886078353206043505936/11389730742220306077398681640625",
+    "variance": "12149344764739957310869465828224/103967431888984959506988525390625"
+  },
+  "symbolic": {
+    "four_mass_remainder_difference": 0,
+    "winding_W_S_H": [
+      36,
+      108,
+      216
+    ]
+  }
+}
